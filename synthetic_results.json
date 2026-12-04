@@ -1,0 +1,152 @@
+{
+  "scope": "synthetic-only; parameters and observations created for software verification",
+  "seed": 2681,
+  "train_flows": 576,
+  "test_flows": 1152,
+  "nuisance_folds": 4,
+  "bootstrap_draws": 399,
+  "illustrative_thresholds": {
+    "teacher_to_ai_contingency": 0.6,
+    "teacher_to_ai_fidelity": 0.88,
+    "student_to_teacher_contingency": 0.55,
+    "student_to_teacher_fidelity": 0.86
+  },
+  "logged_AUBTC_mean": 0.3610436952667297,
+  "selection": {
+    "full_grid_parameters": [
+      0.65,
+      1.0
+    ],
+    "unconstrained_grid_parameters": [
+      0.0,
+      1.0
+    ],
+    "full_train_integrity": {
+      "teacher_to_ai_contingency": 0.6402052517817503,
+      "teacher_to_ai_fidelity": 0.9100513129454375,
+      "student_to_teacher_contingency": 0.7423785875500044,
+      "student_to_teacher_fidelity": 0.9932763860428928
+    }
+  },
+  "policies": {
+    "bc": {
+      "DR": 0.11554015557587717,
+      "FQE": 0.11517791074930811,
+      "WIS": 0.11551291185441984,
+      "oracle_learning": 0.11479805792437991,
+      "target_mass_retained_by_fold": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "ESS_by_step": [
+        1138.6432182989754,
+        1120.6258836470658,
+        1102.8681539855033,
+        1090.4431741810486
+      ],
+      "terminal_ESS_below_illustrative_10pct": false,
+      "terminal_weight_quantiles": [
+        0.343557390326393,
+        0.9969201686839972,
+        1.4571891571221103,
+        1.704488030946137,
+        2.571579483508104
+      ],
+      "simulated_on_policy_AUBTC": 0.3621142146318099,
+      "simulated_integrity_valid_loops_per_attention_unit": 0.3723958333333333,
+      "integrity": {
+        "teacher_to_ai_contingency": 0.16026258908751023,
+        "teacher_to_ai_fidelity": 0.7900656472718776,
+        "student_to_teacher_contingency": 0.41440345903666675,
+        "student_to_teacher_fidelity": 0.6638193021446396
+      },
+      "preserved": false
+    },
+    "unconstrained": {
+      "DR": 0.13471333303891025,
+      "FQE": 0.1350024926719851,
+      "WIS": 0.1408585468582088,
+      "oracle_learning": 0.13525341939912833,
+      "target_mass_retained_by_fold": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "ESS_by_step": [
+        387.1463848777344,
+        126.57425784343302,
+        44.24736132586993,
+        12.089009450065335
+      ],
+      "terminal_ESS_below_illustrative_10pct": true,
+      "terminal_weight_quantiles": [
+        5.973339613813198e-08,
+        0.001042300662125049,
+        0.5581612559115761,
+        35.82770423951606,
+        340.0098555707111
+      ],
+      "simulated_on_policy_AUBTC": 0.3724191852760903,
+      "simulated_integrity_valid_loops_per_attention_unit": 0.6549479166666666,
+      "integrity": {
+        "teacher_to_ai_contingency": 0.0032052517817501847,
+        "teacher_to_ai_fidelity": 0.7508013129454376,
+        "student_to_teacher_contingency": 0.7443872074421148,
+        "student_to_teacher_fidelity": 0.9932763860428928
+      },
+      "preserved": false
+    },
+    "full": {
+      "DR": 0.12357911334735361,
+      "FQE": 0.12419443846469644,
+      "WIS": 0.1270437678030216,
+      "oracle_learning": 0.12424867861129758,
+      "target_mass_retained_by_fold": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "ESS_by_step": [
+        506.17492595922175,
+        223.5706968685297,
+        84.33481595959717,
+        37.73797398355791
+      ],
+      "terminal_ESS_below_illustrative_10pct": true,
+      "terminal_weight_quantiles": [
+        5.973339613813198e-08,
+        0.0013642893103628776,
+        0.7676976068957821,
+        22.768430611389903,
+        108.99723889752079
+      ],
+      "simulated_on_policy_AUBTC": 0.36679586308923806,
+      "simulated_integrity_valid_loops_per_attention_unit": 0.7881944444444444,
+      "integrity": {
+        "teacher_to_ai_contingency": 0.6402052517817503,
+        "teacher_to_ai_fidelity": 0.9100513129454375,
+        "student_to_teacher_contingency": 0.7443872074421148,
+        "student_to_teacher_fidelity": 0.9932763860428928
+      },
+      "preserved": true
+    }
+  },
+  "learning_full_minus_unconstrained": {
+    "difference": -0.011134219691556606,
+    "CI95": [
+      -0.015451407045710108,
+      -0.005985721051662954
+    ]
+  },
+  "simulated_AUBTC_full_minus_unconstrained": {
+    "difference": -0.005623322186852249,
+    "CI95": [
+      -0.006483686010134427,
+      -0.004794908302157093
+    ]
+  }
+}
