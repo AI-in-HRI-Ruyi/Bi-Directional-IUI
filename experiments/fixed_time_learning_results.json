@@ -1,0 +1,231 @@
+{
+  "scope": "synthetic sensitivity only",
+  "flows": 1152,
+  "rounds": 4,
+  "instructional_minutes_both_arms": 20,
+  "seed": 2604,
+  "resamples": 599,
+  "policy_settings_held_from_prior_preview": {
+    "Full constraints": [
+      0.95,
+      0.95,
+      0.95,
+      0.95
+    ],
+    "Unconstrained joint": [
+      0.35,
+      0.35,
+      0.35,
+      0.35
+    ]
+  },
+  "scenarios": {
+    "Helpful action": {
+      "decision_probability_shift_with_uptake": 0.2,
+      "means_by_arm": {
+        "Full constraints": {
+          "delayed_gain_pp": 15.3564453125,
+          "attention_minutes": 2.056011417771295,
+          "valid_loops_per_10_minutes": 14.967119918916472,
+          "discounted_learning": 0.1410641328647175,
+          "AUBTC": 0.3779163482313842,
+          "decision_correct_percent": 77.79947916666667
+        },
+        "Unconstrained joint": {
+          "delayed_gain_pp": 14.5751953125,
+          "attention_minutes": 1.6745530844379626,
+          "valid_loops_per_10_minutes": 0.4354395650057281,
+          "discounted_learning": 0.13445855473971735,
+          "AUBTC": 0.3745022857313846,
+          "decision_correct_percent": 67.86024305555556
+        }
+      },
+      "integrity_by_arm": {
+        "Full constraints": {
+          "TC": 0.9440104166666666,
+          "TF": 0.9830005787037022,
+          "SC": 0.9016927083333334,
+          "SF": 0.9795464409722222
+        },
+        "Unconstrained joint": {
+          "TC": 0.3498263888888889,
+          "TF": 0.7857349537036711,
+          "SC": 0.4016927083333333,
+          "SF": 0.8321940104166666
+        }
+      },
+      "difference_full_minus_unconstrained": {
+        "delayed_gain_pp": 0.78125,
+        "attention_minutes": 0.38145833333333257,
+        "valid_loops_per_10_minutes": 14.531680353910744,
+        "discounted_learning": 0.00660557812500015,
+        "AUBTC": 0.0034140624999995928,
+        "decision_correct_percent": 9.939236111111114
+      },
+      "paired_CI95": {
+        "delayed_gain_pp": [
+          0.6075032552083337,
+          0.9604220920138893
+        ],
+        "attention_minutes": [
+          0.3690078124999976,
+          0.3927630208333312
+        ],
+        "valid_loops_per_10_minutes": [
+          14.199365758255823,
+          14.855703722074606
+        ],
+        "discounted_learning": [
+          0.0057812341796875544,
+          0.007510043261718731
+        ],
+        "AUBTC": [
+          0.002950097656249201,
+          0.003912207031250422
+        ],
+        "decision_correct_percent": [
+          8.702256944444443,
+          11.265190972222214
+        ]
+      }
+    },
+    "No learning effect": {
+      "decision_probability_shift_with_uptake": 0.0,
+      "means_by_arm": {
+        "Full constraints": {
+          "delayed_gain_pp": 14.03537326388889,
+          "attention_minutes": 2.056011417771295,
+          "valid_loops_per_10_minutes": 14.967119918916472,
+          "discounted_learning": 0.12920480864596734,
+          "AUBTC": 0.37170345760638485,
+          "decision_correct_percent": 59.982638888888886
+        },
+        "Unconstrained joint": {
+          "delayed_gain_pp": 14.03537326388889,
+          "attention_minutes": 1.6745530844379626,
+          "valid_loops_per_10_minutes": 0.4354395650057281,
+          "discounted_learning": 0.12920480864596734,
+          "AUBTC": 0.37170345760638485,
+          "decision_correct_percent": 59.982638888888886
+        }
+      },
+      "integrity_by_arm": {
+        "Full constraints": {
+          "TC": 0.9440104166666666,
+          "TF": 0.9830005787037022,
+          "SC": 0.9016927083333334,
+          "SF": 0.9795464409722222
+        },
+        "Unconstrained joint": {
+          "TC": 0.3498263888888889,
+          "TF": 0.7857349537036711,
+          "SC": 0.4016927083333333,
+          "SF": 0.8321940104166666
+        }
+      },
+      "difference_full_minus_unconstrained": {
+        "delayed_gain_pp": 0.0,
+        "attention_minutes": 0.38145833333333257,
+        "valid_loops_per_10_minutes": 14.531680353910744,
+        "discounted_learning": 0.0,
+        "AUBTC": 0.0,
+        "decision_correct_percent": 0.0
+      },
+      "paired_CI95": {
+        "delayed_gain_pp": [
+          0.0,
+          0.0
+        ],
+        "attention_minutes": [
+          0.3690078124999976,
+          0.3927630208333312
+        ],
+        "valid_loops_per_10_minutes": [
+          14.199365758255823,
+          14.855703722074606
+        ],
+        "discounted_learning": [
+          0.0,
+          0.0
+        ],
+        "AUBTC": [
+          0.0,
+          0.0
+        ],
+        "decision_correct_percent": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "Misguided action": {
+      "decision_probability_shift_with_uptake": -0.2,
+      "means_by_arm": {
+        "Full constraints": {
+          "delayed_gain_pp": 12.616644965277779,
+          "attention_minutes": 2.056011417771295,
+          "valid_loops_per_10_minutes": 14.967119918916472,
+          "discounted_learning": 0.11686075200534228,
+          "AUBTC": 0.36513119198138466,
+          "decision_correct_percent": 41.471354166666664
+        },
+        "Unconstrained joint": {
+          "delayed_gain_pp": 13.32736545138889,
+          "attention_minutes": 1.6745530844379626,
+          "valid_loops_per_10_minutes": 0.4354395650057281,
+          "discounted_learning": 0.12334454497409235,
+          "AUBTC": 0.3685198638563849,
+          "decision_correct_percent": 51.21527777777778
+        }
+      },
+      "integrity_by_arm": {
+        "Full constraints": {
+          "TC": 0.9440104166666666,
+          "TF": 0.9830005787037022,
+          "SC": 0.9016927083333334,
+          "SF": 0.9795464409722222
+        },
+        "Unconstrained joint": {
+          "TC": 0.3498263888888889,
+          "TF": 0.7857349537036711,
+          "SC": 0.4016927083333333,
+          "SF": 0.8321940104166666
+        }
+      },
+      "difference_full_minus_unconstrained": {
+        "delayed_gain_pp": -0.7107204861111107,
+        "attention_minutes": 0.38145833333333257,
+        "valid_loops_per_10_minutes": 14.531680353910744,
+        "discounted_learning": -0.006483792968750068,
+        "AUBTC": -0.0033886718750002487,
+        "decision_correct_percent": -9.743923611111114
+      },
+      "paired_CI95": {
+        "delayed_gain_pp": [
+          -0.8763292100694449,
+          -0.5669487847222214
+        ],
+        "attention_minutes": [
+          0.3690078124999976,
+          0.3927630208333312
+        ],
+        "valid_loops_per_10_minutes": [
+          14.199365758255823,
+          14.855703722074606
+        ],
+        "discounted_learning": [
+          -0.007250579785156318,
+          -0.005699711328124952
+        ],
+        "AUBTC": [
+          -0.003964941406249323,
+          -0.002898144531250391
+        ],
+        "decision_correct_percent": [
+          -10.872395833333336,
+          -8.570963541666664
+        ]
+      }
+    }
+  }
+}
