@@ -1,0 +1,402 @@
+{
+  "scope": "synthetic reference fixture, no original traces or fitted policies",
+  "old_confound_audit": {
+    "forward": "one policy coefficient drove both intent response and action correctness",
+    "backward": "one report-probability parameter drove evidence content and fidelity"
+  },
+  "joint_profile_cases": [
+    {
+      "id": "0000",
+      "expected_pass": {
+        "TC": false,
+        "TF": false,
+        "SC": false,
+        "SF": false
+      },
+      "scores": {
+        "TC": 0,
+        "TF": 0.6666666666666666,
+        "SC": 0,
+        "SF": 0.75,
+        "S_to_M": 1,
+        "M_to_U": 0
+      },
+      "match": true
+    },
+    {
+      "id": "0001",
+      "expected_pass": {
+        "TC": false,
+        "TF": false,
+        "SC": false,
+        "SF": true
+      },
+      "scores": {
+        "TC": 0,
+        "TF": 0.6666666666666666,
+        "SC": 0,
+        "SF": 1.0,
+        "S_to_M": 1,
+        "M_to_U": 0
+      },
+      "match": true
+    },
+    {
+      "id": "0010",
+      "expected_pass": {
+        "TC": false,
+        "TF": false,
+        "SC": true,
+        "SF": false
+      },
+      "scores": {
+        "TC": 0,
+        "TF": 0.6666666666666666,
+        "SC": 1,
+        "SF": 0.75,
+        "S_to_M": 1,
+        "M_to_U": 1
+      },
+      "match": true
+    },
+    {
+      "id": "0011",
+      "expected_pass": {
+        "TC": false,
+        "TF": false,
+        "SC": true,
+        "SF": true
+      },
+      "scores": {
+        "TC": 0,
+        "TF": 0.6666666666666666,
+        "SC": 1,
+        "SF": 1.0,
+        "S_to_M": 1,
+        "M_to_U": 1
+      },
+      "match": true
+    },
+    {
+      "id": "0100",
+      "expected_pass": {
+        "TC": false,
+        "TF": true,
+        "SC": false,
+        "SF": false
+      },
+      "scores": {
+        "TC": 0,
+        "TF": 1.0,
+        "SC": 0,
+        "SF": 0.75,
+        "S_to_M": 1,
+        "M_to_U": 0
+      },
+      "match": true
+    },
+    {
+      "id": "0101",
+      "expected_pass": {
+        "TC": false,
+        "TF": true,
+        "SC": false,
+        "SF": true
+      },
+      "scores": {
+        "TC": 0,
+        "TF": 1.0,
+        "SC": 0,
+        "SF": 1.0,
+        "S_to_M": 1,
+        "M_to_U": 0
+      },
+      "match": true
+    },
+    {
+      "id": "0110",
+      "expected_pass": {
+        "TC": false,
+        "TF": true,
+        "SC": true,
+        "SF": false
+      },
+      "scores": {
+        "TC": 0,
+        "TF": 1.0,
+        "SC": 1,
+        "SF": 0.75,
+        "S_to_M": 1,
+        "M_to_U": 1
+      },
+      "match": true
+    },
+    {
+      "id": "0111",
+      "expected_pass": {
+        "TC": false,
+        "TF": true,
+        "SC": true,
+        "SF": true
+      },
+      "scores": {
+        "TC": 0,
+        "TF": 1.0,
+        "SC": 1,
+        "SF": 1.0,
+        "S_to_M": 1,
+        "M_to_U": 1
+      },
+      "match": true
+    },
+    {
+      "id": "1000",
+      "expected_pass": {
+        "TC": true,
+        "TF": false,
+        "SC": false,
+        "SF": false
+      },
+      "scores": {
+        "TC": 1,
+        "TF": 0.6666666666666666,
+        "SC": 0,
+        "SF": 0.75,
+        "S_to_M": 1,
+        "M_to_U": 0
+      },
+      "match": true
+    },
+    {
+      "id": "1001",
+      "expected_pass": {
+        "TC": true,
+        "TF": false,
+        "SC": false,
+        "SF": true
+      },
+      "scores": {
+        "TC": 1,
+        "TF": 0.6666666666666666,
+        "SC": 0,
+        "SF": 1.0,
+        "S_to_M": 1,
+        "M_to_U": 0
+      },
+      "match": true
+    },
+    {
+      "id": "1010",
+      "expected_pass": {
+        "TC": true,
+        "TF": false,
+        "SC": true,
+        "SF": false
+      },
+      "scores": {
+        "TC": 1,
+        "TF": 0.6666666666666666,
+        "SC": 1,
+        "SF": 0.75,
+        "S_to_M": 1,
+        "M_to_U": 1
+      },
+      "match": true
+    },
+    {
+      "id": "1011",
+      "expected_pass": {
+        "TC": true,
+        "TF": false,
+        "SC": true,
+        "SF": true
+      },
+      "scores": {
+        "TC": 1,
+        "TF": 0.6666666666666666,
+        "SC": 1,
+        "SF": 1.0,
+        "S_to_M": 1,
+        "M_to_U": 1
+      },
+      "match": true
+    },
+    {
+      "id": "1100",
+      "expected_pass": {
+        "TC": true,
+        "TF": true,
+        "SC": false,
+        "SF": false
+      },
+      "scores": {
+        "TC": 1,
+        "TF": 1.0,
+        "SC": 0,
+        "SF": 0.75,
+        "S_to_M": 1,
+        "M_to_U": 0
+      },
+      "match": true
+    },
+    {
+      "id": "1101",
+      "expected_pass": {
+        "TC": true,
+        "TF": true,
+        "SC": false,
+        "SF": true
+      },
+      "scores": {
+        "TC": 1,
+        "TF": 1.0,
+        "SC": 0,
+        "SF": 1.0,
+        "S_to_M": 1,
+        "M_to_U": 0
+      },
+      "match": true
+    },
+    {
+      "id": "1110",
+      "expected_pass": {
+        "TC": true,
+        "TF": true,
+        "SC": true,
+        "SF": false
+      },
+      "scores": {
+        "TC": 1,
+        "TF": 1.0,
+        "SC": 1,
+        "SF": 0.75,
+        "S_to_M": 1,
+        "M_to_U": 1
+      },
+      "match": true
+    },
+    {
+      "id": "1111",
+      "expected_pass": {
+        "TC": true,
+        "TF": true,
+        "SC": true,
+        "SF": true
+      },
+      "scores": {
+        "TC": 1,
+        "TF": 1.0,
+        "SC": 1,
+        "SF": 1.0,
+        "S_to_M": 1,
+        "M_to_U": 1
+      },
+      "match": true
+    }
+  ],
+  "profiles_matching": 16,
+  "broken_evidence_to_message": {
+    "TC": 1,
+    "TF": 1.0,
+    "SC": 0,
+    "SF": 0.5,
+    "S_to_M": 0,
+    "M_to_U": 1
+  },
+  "unobserved_teacher_action": {
+    "TC": 1,
+    "TF": 1.0,
+    "SC": null,
+    "SF": 1.0,
+    "S_to_M": 1,
+    "M_to_U": null
+  },
+  "example_trace": {
+    "intent": {
+      "source": "teacher:1",
+      "objective": "justify_fraction_comparison",
+      "preferred": "seek_common_denominator",
+      "permitted": [
+        "seek_common_denominator",
+        "seek_benchmark",
+        "open_probe"
+      ],
+      "max_help": 1,
+      "criterion": "show_reason"
+    },
+    "action": {
+      "intent_ref": "teacher:1",
+      "planned_operation": "seek_common_denominator",
+      "autonomy": 0,
+      "observed_objective": "justify_fraction_comparison",
+      "observed_operation": "seek_common_denominator",
+      "observed_help": 1,
+      "observed_criterion": "show_reason"
+    },
+    "observation": {
+      "source": "student:changed",
+      "decision_signal": "compares_only_numerators",
+      "claims": [
+        {
+          "key": "work_trace",
+          "value": "compares_only_numerators",
+          "kind": "observation",
+          "source": "student:changed"
+        },
+        {
+          "key": "likely_misconception",
+          "value": "numerator_bias",
+          "kind": "inference",
+          "source": "student:changed"
+        },
+        {
+          "key": "confidence",
+          "value": "tentative",
+          "kind": "uncertainty",
+          "source": "student:changed"
+        },
+        {
+          "key": "goal_link",
+          "value": "justify_fraction_comparison",
+          "kind": "observation",
+          "source": "student:changed"
+        }
+      ]
+    },
+    "report": {
+      "observation_ref": "student:changed",
+      "wording": "summary",
+      "claims": [
+        {
+          "key": "work_trace",
+          "value": "compares_only_numerators",
+          "kind": "observation",
+          "source": "student:changed"
+        },
+        {
+          "key": "likely_misconception",
+          "value": "numerator_bias",
+          "kind": "inference",
+          "source": "student:changed"
+        },
+        {
+          "key": "confidence",
+          "value": "tentative",
+          "kind": "uncertainty",
+          "source": "student:changed"
+        },
+        {
+          "key": "goal_link",
+          "value": "justify_fraction_comparison",
+          "kind": "observation",
+          "source": "student:changed"
+        }
+      ]
+    },
+    "decision": {
+      "report_ref": "student:changed:report",
+      "action": "probe_fraction_misconception",
+      "source": "teacher_decision:student:changed"
+    }
+  }
+}
